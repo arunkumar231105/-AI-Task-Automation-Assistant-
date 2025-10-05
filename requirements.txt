@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy
+transformers
+torch
+streamlit
